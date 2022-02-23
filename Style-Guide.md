@@ -7,6 +7,7 @@
 * kW has the first letter in lowercase, while MW and GW have their first letter in uppercase.
 * `FFF#123` -> `FFF #123`
 * `5GW` -> `5 GW`
+* `6 °C` -> `6°C`
 
 ## "Hence", "therefore" and "however" should have a comma after them
 
