@@ -16,10 +16,11 @@
 `However, the example actually has 12 steam networks`
 See this Quora answer for more examples for "therefore": https://qr.ae/pGQoWn
 
-## Comma bonanza
+## A comma should be placed whenever there's a breathing pause
+
+This example demonstrates the added comma inside of <> characters.
 
 `Moving on from producing steam to turning it into power, every heat exchanger produces 103.09 steam per second<,> while every steam turbine consumes 60 steam per second.`
-`Also, you want to make sure the generated steam has enough pipe space to flow from the exchangers to the turbines without backing up, which is not an issue<,> except for enormous nuclear plants.`
 
 ## Capitalizing the first word after a colon
 
