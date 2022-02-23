@@ -18,7 +18,7 @@ See this Quora answer for more examples for "therefore": https://qr.ae/pGQoWn
 
 ## A comma should be placed whenever there's a breathing pause
 
-This example demonstrates the added comma inside of <> characters.
+This example demonstrates the added comma inside of <> characters:
 
 `Moving on from producing steam to turning it into power, every heat exchanger produces 103.09 steam per second<,> while every steam turbine consumes 60 steam per second.`
 
